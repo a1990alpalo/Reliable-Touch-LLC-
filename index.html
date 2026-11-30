@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reliable Touch LLC | Cleaning Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" data-header>
+    <a class="brand" href="#home" aria-label="Reliable Touch LLC home">
+      <span class="brand-mark">RT</span>
+      <span>
+        <strong>Reliable Touch LLC</strong>
+        <small>Cleaning Services</small>
+      </span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="site-nav" data-nav>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#estimate">Estimate</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Residential and commercial cleaning</p>
+        <h1>Reliable Touch LLC</h1>
+        <p class="hero-copy">
+          Detailed, dependable cleaning services for homes, offices, move-ins, move-outs, and recurring care.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#estimate">Get Estimate</a>
+          <a class="button secondary" href="#services">View Services</a>
+        </div>
+      </div>
+
+      <div class="hero-strip" aria-label="Service highlights">
+        <div>
+          <strong>Recurring</strong>
+          <span>Weekly, biweekly, monthly</span>
+        </div>
+        <div>
+          <strong>Deep Clean</strong>
+          <span>Kitchens, baths, baseboards</span>
+        </div>
+        <div>
+          <strong>Business</strong>
+          <span>Office and suite cleaning</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro section-band">
+      <div class="section-inner split">
+        <div class="reveal">
+          <p class="eyebrow">Clean spaces, calmer days</p>
+          <h2>Built for people who want the job done right.</h2>
+        </div>
+        <p class="lead reveal">
+          Reliable Touch LLC can be shaped around your real service area, pricing, photos, and customer reviews later. For now, this gives you a polished launch-ready structure.
+        </p>
+      </div>
+    </section>
+
+    <section class="services section-inner" id="services">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Services</p>
+        <h2>Cleaning options for every kind of space.</h2>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card reveal">
+          <div class="icon">H</div>
+          <h3>Home Cleaning</h3>
+          <p>Routine cleaning for kitchens, bathrooms, bedrooms, living areas, floors, and high-touch surfaces.</p>
+          <button type="button" data-service="Home Cleaning">Select</button>
+        </article>
+        <article class="service-card reveal">
+          <div class="icon">D</div>
+          <h3>Deep Cleaning</h3>
+          <p>More detailed resets for buildup, appliances, fixtures, trim, baseboards, and hard-to-reach areas.</p>
+          <button type="button" data-service="Deep Cleaning">Select</button>
+        </article>
+        <article class="service-card reveal">
+          <div class="icon">M</div>
+          <h3>Move-In / Move-Out</h3>
+          <p>Empty-home cleaning for renters, homeowners, property managers, and real estate transitions.</p>
+          <button type="button" data-service="Move-In / Move-Out">Select</button>
+        </article>
+        <article class="service-card reveal">
+          <div class="icon">O</div>
+          <h3>Office Cleaning</h3>
+          <p>Reliable cleaning for small offices, studios, suites, waiting rooms, restrooms, and break areas.</p>
+          <button type="button" data-service="Office Cleaning">Select</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="process section-band" id="process">
+      <div class="section-inner">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Process</p>
+          <h2>A simple path to a cleaner space.</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <span>01</span>
+            <h3>Request</h3>
+            <p>Share the service type, space size, schedule, and any priority areas.</p>
+          </div>
+          <div class="timeline-item reveal">
+            <span>02</span>
+            <h3>Confirm</h3>
+            <p>Reliable Touch LLC confirms scope, timing, supplies, and access details.</p>
+          </div>
+          <div class="timeline-item reveal">
+            <span>03</span>
+            <h3>Clean</h3>
+            <p>The space gets cleaned with a clear checklist and professional attention.</p>
+          </div>
+          <div class="timeline-item reveal">
+            <span>04</span>
+            <h3>Review</h3>
+            <p>Final details are checked so the finished result feels fresh and complete.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="estimate section-inner" id="estimate">
+      <div class="estimate-copy reveal">
+        <p class="eyebrow">Quick estimate</p>
+        <h2>Plan a cleaning request in seconds.</h2>
+        <p class="lead">
+          This estimator is a placeholder tool. Later, we can connect it to your real prices, email, forms, or booking software.
+        </p>
+      </div>
+
+      <form class="estimate-panel reveal" data-estimator>
+        <label>
+          Service Type
+          <select name="service">
+            <option>Home Cleaning</option>
+            <option>Deep Cleaning</option>
+            <option>Move-In / Move-Out</option>
+            <option>Office Cleaning</option>
+          </select>
+        </label>
+
+        <label>
+          Space Size
+          <select name="size">
+            <option value="small">Small</option>
+            <option value="medium" selected>Medium</option>
+            <option value="large">Large</option>
+          </select>
+        </label>
+
+        <label>
+          Frequency
+          <select name="frequency">
+            <option value="once">One-time</option>
+            <option value="weekly">Weekly</option>
+            <option value="biweekly" selected>Biweekly</option>
+            <option value="monthly">Monthly</option>
+          </select>
+        </label>
+
+        <label class="checkbox-row">
+          <input type="checkbox" name="extras">
+          <span>Add interior appliance detail</span>
+        </label>
+
+        <div class="estimate-result" aria-live="polite">
+          <span>Estimated starting range</span>
+          <strong data-estimate-output>$145 - $195</strong>
+        </div>
+      </form>
+    </section>
+
+    <section class="proof section-band">
+      <div class="section-inner proof-layout">
+        <div class="stats reveal">
+          <div>
+            <strong data-count="100">0</strong>
+            <span>Detail focused</span>
+          </div>
+          <div>
+            <strong data-count="4">0</strong>
+            <span>Core service types</span>
+          </div>
+          <div>
+            <strong data-count="24">0</strong>
+            <span>Hour response goal</span>
+          </div>
+        </div>
+
+        <blockquote class="testimonial reveal">
+          <p>Reliable Touch LLC gives you a professional first impression now, with room to add real customer reviews as the business details are finalized.</p>
+          <cite>Placeholder testimonial</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="contact section-inner" id="contact">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Ready for your real details.</h2>
+      </div>
+
+      <div class="contact-layout">
+        <div class="contact-info reveal">
+          <p>Add the phone number, email, service area, hours, insurance note, and booking link when you are ready.</p>
+          <a href="tel:+10000000000">Phone: Coming soon</a>
+          <a href="mailto:hello@reliabletouchllc.com">Email: Coming soon</a>
+          <span>Service Area: Coming soon</span>
+        </div>
+
+        <form class="contact-form reveal">
+          <input type="text" placeholder="Name" aria-label="Name">
+          <input type="email" placeholder="Email" aria-label="Email">
+          <textarea placeholder="Tell us what you need cleaned" aria-label="Message"></textarea>
+          <button class="button primary" type="button">Request Cleaning</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Reliable Touch LLC</span>
+    <span>Cleaning Services</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
