@@ -654,3 +654,6 @@ footer {
     flex-direction: column;
   }
 }
+
+/* Property care expansion */
+.service-note{margin-top:1.5rem}.business-qr{display:block;max-width:100%;height:auto;background:white;border:1px solid #dce5e4;border-radius:8px}.proof[hidden]{display:none!important}
